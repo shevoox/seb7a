@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبحة إلكترونية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="dhikrText">سبحان الله</header>
+
+<div class="counter-container" id="tapArea">
+    <div class="circle" id="circle">
+        <div class="count" id="count">0</div>
+        <div class="limit">33</div>
+    </div>
+</div>
+
+<footer>
+    <button class="footer-btn" onclick="resetCounter()">🔄</button>
+    <button class="footer-btn" onclick="toggleLock()">🔒</button>
+    <button class="footer-btn" onclick="changeDhikr()">🔁</button>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
